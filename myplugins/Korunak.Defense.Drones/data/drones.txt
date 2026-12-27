@@ -50,7 +50,7 @@ ship "Nock :KDD"
 		"heat dissipation" .9
 		"outfit space" 60
 		"weapon capacity" 16
-		"engine capacity" 20
+		"engine capacity" 28
 		"self destruct" .25
 		weapon
 			"blast radius" 7
@@ -90,7 +90,7 @@ ship "Super Nock :KDD"
 		"heat dissipation" .9
 		"outfit space" 75
 		"weapon capacity" 24
-		"engine capacity" 20
+		"engine capacity" 28
 		"self destruct" .5
 		weapon
 			"blast radius" 10

@@ -27,6 +27,7 @@ The *KRD-2952MUX* repair droid, the basic *Defense Drone* and the carriers *Frei
 
 | Date | Version | Comment |
 |------|---------|---------|
+| 2026-12-27 | 2.0.3 | Fix: Engine capacity of Nock and Super Nock (20-->28) |
 | 2026-11-23 | 2.0.2 | Fix: Reestablished full compatibility with Pickerberry Shipyards (thx Redtechgamer236). |
 | 2026-11-22 | 2.0.1 | Fix: Added missing admin costs for the carriers. |
 | 2026-11-22 | 2.0.0 | Reworked all drones and ships -- lore, stats (incl. administrative costs), stock sales, variants, fleet deployment. Removed the secret Syndicate Security carrier, added a purchasable Bulk Freighter carrier-modification, and a Manta-derived drone carrier, the *Skate* (artwork by Kitteh). Reworked events. |
